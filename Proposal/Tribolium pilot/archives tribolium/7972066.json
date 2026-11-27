@@ -1,0 +1,310 @@
+{
+  "access": {
+    "embargo": {
+      "active": false,
+      "reason": null
+    },
+    "files": "public",
+    "record": "public",
+    "status": "open"
+  },
+  "created": "2023-05-25T21:23:50.641459+00:00",
+  "custom_fields": {},
+  "deletion_status": {
+    "is_deleted": false,
+    "status": "P"
+  },
+  "files": {
+    "count": 2,
+    "enabled": true,
+    "entries": {
+      "BeetleTeamTriboliumDataArchive.xlsx": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:0f91fd6318ae7a51018a5901d8fd1004",
+        "ext": "xlsx",
+        "id": "fb8a0714-2f7c-4bd0-ba93-2464245a9b59",
+        "key": "BeetleTeamTriboliumDataArchive.xlsx",
+        "links": {
+          "content": "https://zenodo.org/api/records/7972066/files/BeetleTeamTriboliumDataArchive.xlsx/content",
+          "self": "https://zenodo.org/api/records/7972066/files/BeetleTeamTriboliumDataArchive.xlsx"
+        },
+        "metadata": null,
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 224638,
+        "storage_class": "L"
+      },
+      "README.md": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:5e3b425c9479970953b9ec013941322a",
+        "ext": "md",
+        "id": "4fda686d-b6f1-483f-84bc-705c38307d70",
+        "key": "README.md",
+        "links": {
+          "content": "https://zenodo.org/api/records/7972066/files/README.md/content",
+          "self": "https://zenodo.org/api/records/7972066/files/README.md"
+        },
+        "metadata": null,
+        "mimetype": "text/markdown",
+        "size": 13712,
+        "storage_class": "L"
+      }
+    },
+    "order": [],
+    "total_bytes": 238350
+  },
+  "id": "7972066",
+  "is_draft": false,
+  "is_published": true,
+  "links": {
+    "access": "https://zenodo.org/api/records/7972066/access",
+    "access_grants": "https://zenodo.org/api/records/7972066/access/grants",
+    "access_links": "https://zenodo.org/api/records/7972066/access/links",
+    "access_request": "https://zenodo.org/api/records/7972066/access/request",
+    "access_users": "https://zenodo.org/api/records/7972066/access/users",
+    "communities": "https://zenodo.org/api/records/7972066/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/7972066/communities-suggestions",
+    "doi": "https://doi.org/10.5061/dryad.qjq2bvqmp",
+    "draft": "https://zenodo.org/api/records/7972066/draft",
+    "file_modification": "https://zenodo.org/api/records/7972066/file-modification",
+    "files": "https://zenodo.org/api/records/7972066/files",
+    "latest": "https://zenodo.org/api/records/7972066/versions/latest",
+    "latest_html": "https://zenodo.org/records/7972066/latest",
+    "media_files": "https://zenodo.org/api/records/7972066/media-files",
+    "parent": "https://zenodo.org/api/records/7972065",
+    "parent_html": "https://zenodo.org/records/7972065",
+    "preview_html": "https://zenodo.org/records/7972066?preview=1",
+    "quota_increase": "https://zenodo.org/api/records/7972066/quota-increase",
+    "request_deletion": "https://zenodo.org/api/records/7972066/request-deletion",
+    "requests": "https://zenodo.org/api/records/7972066/requests",
+    "reserve_doi": "https://zenodo.org/api/records/7972066/draft/pids/doi",
+    "self": "https://zenodo.org/api/records/7972066",
+    "self_doi": "https://doi.org/10.5061/dryad.qjq2bvqmp",
+    "self_doi_html": "https://zenodo.org/doi/10.5061/dryad.qjq2bvqmp",
+    "self_html": "https://zenodo.org/records/7972066",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:7972066/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:7972066/sequence/default",
+    "versions": "https://zenodo.org/api/records/7972066/versions"
+  },
+  "media_files": {
+    "count": 0,
+    "enabled": false,
+    "entries": {},
+    "order": [],
+    "total_bytes": 0
+  },
+  "metadata": {
+    "additional_descriptions": [
+      {
+        "description": "<p>The data archive is contained in a single Excel<em> </em>workbook, with a separate worksheet for each data set.</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 0210474</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9206678</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9306271</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9319073</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9616205</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9625576</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9973126</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9981374</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9981423</p><p>Funding provided by: National Science Foundation<br>Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001<br>Award Number: DMS 9981458</p>",
+        "type": {
+          "id": "notes",
+          "title": {
+            "de": "Anmerkungen",
+            "en": "Notes"
+          }
+        }
+      }
+    ],
+    "creators": [
+      {
+        "affiliations": [
+          {
+            "name": "California State University Los Angeles"
+          }
+        ],
+        "person_or_org": {
+          "family_name": "Desharnais",
+          "given_name": "Robert",
+          "identifiers": [
+            {
+              "identifier": "0000-0003-2874-6835",
+              "scheme": "orcid"
+            }
+          ],
+          "name": "Desharnais, Robert",
+          "type": "personal"
+        }
+      }
+    ],
+    "description": "<p>The Beetle Team Tribolium Data Archive is a collection of 10 data sets created and/or analyzed over a 20-year period by a multidisciplinary group of collaborators, the \"Beetle Team\" (Jim Cushing, R. F. Costantino, Brian Dennis, Robert A. Desharnais, Shandelle M. Henson, Aaron A. King, and Jeffrey Edmunds). The data are from population laboratory experiments using the flour beetle <em>Tribolium castaneum</em>. Their research program was focused on providing biological evidence of complex nonlinear population dynamics.</p>",
+    "publication_date": "2023-05-25",
+    "publisher": "Zenodo",
+    "related_identifiers": [
+      {
+        "identifier": "10.1038/375227a0",
+        "relation_type": {
+          "id": "iscitedby",
+          "title": {
+            "de": "Wird zitiert von",
+            "en": "Is cited by"
+          }
+        },
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.2307/5923",
+        "relation_type": {
+          "id": "iscitedby",
+          "title": {
+            "de": "Wird zitiert von",
+            "en": "Is cited by"
+          }
+        },
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1006/bulm.1997.0017",
+        "relation_type": {
+          "id": "iscitedby",
+          "title": {
+            "de": "Wird zitiert von",
+            "en": "Is cited by"
+          }
+        },
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1006/bulm.1999.0136",
+        "relation_type": {
+          "id": "iscitedby",
+          "title": {
+            "de": "Wird zitiert von",
+            "en": "Is cited by"
+          }
+        },
+        "scheme": "doi"
+      }
+    ],
+    "resource_type": {
+      "id": "dataset",
+      "title": {
+        "de": "Datensatz",
+        "en": "Dataset"
+      }
+    },
+    "rights": [
+      {
+        "description": {
+          "en": "CC0 waives copyright interest in a work you've created and dedicates it to the world-wide public domain. Use CC0 to opt out of copyright entirely and ensure your work has the widest reach."
+        },
+        "icon": "cc-cc0-icon",
+        "id": "cc0-1.0",
+        "props": {
+          "scheme": "spdx",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+        },
+        "title": {
+          "en": "Creative Commons Zero v1.0 Universal"
+        }
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "Tribolium castaneum"
+      },
+      {
+        "subject": "nonlinear dynamics"
+      },
+      {
+        "subject": "Population Ecology"
+      },
+      {
+        "subject": "laboratory microcosms"
+      }
+    ],
+    "title": "Beetle Team Tribolium Data Archive"
+  },
+  "parent": {
+    "access": {
+      "owned_by": {
+        "user": "90070"
+      }
+    },
+    "communities": {
+      "default": "734b6452-1f40-4db0-b218-08ab1d568b7f",
+      "entries": [
+        {
+          "access": {
+            "member_policy": "open",
+            "members_visibility": "public",
+            "record_submission_policy": "open",
+            "review_policy": "open",
+            "visibility": "public"
+          },
+          "children": {
+            "allow": false
+          },
+          "created": "2020-02-04T14:03:17.992421+00:00",
+          "custom_fields": {},
+          "deletion_status": {
+            "is_deleted": false,
+            "status": "P"
+          },
+          "id": "734b6452-1f40-4db0-b218-08ab1d568b7f",
+          "links": {},
+          "metadata": {
+            "curation_policy": "<p>The Dryad collection in Zenodo contains datasets mirrored from the Dryad Digital Repository. If you want your dataset to appear here, submit it through <a href=\"https://datadryad.org\">https://datadryad.org</a>. No other datasets will be accepted.</p>",
+            "description": "Dryad is an international open-access repository of research data, especially data underlying scientific and medical publications. Dryad is a curated general-purpose repository that makes data discoverable, freely reusable, and citable.",
+            "organizations": [
+              {
+                "id": "00x6h5n95"
+              }
+            ],
+            "page": "<p>Dryad is a community-governed open data publishing and curation repository. Through Dryad and Zenodo&#39;s partnership, Zenodo hosts a preservation copy of Dryad datasets, available through this Zenodo Community. For more information or to access the original published datasets, visit&nbsp;<a href=\"https://datadryad.org/\">https://datadryad.org</a>.</p>",
+            "title": "Dryad",
+            "type": {
+              "id": "organization"
+            },
+            "website": "https://datadryad.org"
+          },
+          "revision_id": 3,
+          "slug": "dryad",
+          "updated": "2024-02-01T21:26:57.292847+00:00"
+        }
+      ],
+      "ids": [
+        "734b6452-1f40-4db0-b218-08ab1d568b7f"
+      ]
+    },
+    "id": "7972065",
+    "pids": {}
+  },
+  "pids": {
+    "doi": {
+      "identifier": "10.5061/dryad.qjq2bvqmp",
+      "provider": "external"
+    },
+    "oai": {
+      "identifier": "oai:zenodo.org:7972066",
+      "provider": "oai"
+    }
+  },
+  "revision_id": 2,
+  "stats": {
+    "all_versions": {
+      "data_volume": 17547162.0,
+      "downloads": 126,
+      "unique_downloads": 117,
+      "unique_views": 145,
+      "views": 146
+    },
+    "this_version": {
+      "data_volume": 17547162.0,
+      "downloads": 126,
+      "unique_downloads": 117,
+      "unique_views": 145,
+      "views": 146
+    }
+  },
+  "status": "published",
+  "swh": {},
+  "updated": "2023-05-26T14:26:56.086294+00:00",
+  "versions": {
+    "index": 1,
+    "is_latest": true
+  }
+}
